@@ -15,3 +15,4 @@ smart-contract/coverage/
 smart-contract/integration_snapshots/
 *.profraw
 *.profdata
+.github/workflows/
